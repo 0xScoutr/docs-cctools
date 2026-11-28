@@ -9,7 +9,7 @@ icon: "list"
     (the spec the tree builds: see the header of that script; without --spec it reads the live API)
     Source of truth: cctools2/backend/src/lib/api/openapi-spec.ts */}
 
-Los 48 endpoints viven bajo `https://api.cctools.network`, devuelven el
+Los 49 endpoints viven bajo `https://api.cctools.network`, devuelven el
 envoltorio estándar `{ data, pagination, meta }` y requieren el header
 `X-API-Key`. La única excepción es `/api/v1/public/status`, que no necesita
 clave y responde directamente con su payload.
@@ -110,6 +110,7 @@ DeFi and trading: protocol TVL, token registry, liquidity pools, tickers and tra
 
 | Endpoint | Descripción | Uso | Fuente |
 |---|---|---|---|
+| `GET /api/v1/public/markets/fear-greed` | Fear and greed reading | Uso personal | CCTools fear and greed reading, computed by CCTools from CoinGecko and OKX market data, Canton network data and news |
 | `GET /api/v1/public/markets/pools/oneswap` | OneSwap liquidity pools | Uso personal | OneSwap, cached by CCTools |
 | `GET /api/v1/public/markets/pools/send` | Send liquidity pools | Uso personal | Send, cached by CCTools |
 | `GET /api/v1/public/markets/pools/tradecraft` | Tradecraft liquidity pools | Uso personal | Tradecraft, cached by CCTools |
@@ -120,7 +121,7 @@ DeFi and trading: protocol TVL, token registry, liquidity pools, tickers and tra
 
 ```bash
 curl -H "X-API-Key: cck_..." \
-  "https://api.cctools.network/api/v1/public/markets/pools/oneswap"
+  "https://api.cctools.network/api/v1/public/markets/fear-greed"
 ```
 
 ## Contenido y directorios
@@ -151,7 +152,7 @@ Public profiles, badges, contributions, activity.
 | `GET /api/v1/public/users/{username}` | Public profile | Uso personal | CCTools community profiles |
 | `GET /api/v1/public/users/{username}/activity` | Completed campaigns | Uso personal | CCTools community profiles |
 | `GET /api/v1/public/users/{username}/badges` | Badges earned | Uso personal | CCTools community profiles |
-| `GET /api/v1/public/users/{username}/contributions` | Accepted listings | Uso personal | CCTools community profiles |
+| `GET /api/v1/public/users/{username}/contributions` | Accepted contributions | Uso personal | CCTools community profiles |
 
 ```bash
 curl -H "X-API-Key: cck_..." \
