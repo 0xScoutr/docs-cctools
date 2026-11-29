@@ -57,7 +57,7 @@ Canton Coin 在每一轮按照一个随时间递减的时间表发行。一天�
 - `methodology.json` - 每个数值的读取方法
 - `status.json` - 最新的最终日和临时日
 
-按轮次的数据同样无需密钥，位于 `https://api.cctools.network/api/open/network-history/v1/`：`round-issuance.csv` 列出每一轮按类别的发行量，某一天的发行列即为从 `first_round` 到 `last_round` 各轮之和；`rounds.csv` 列出超级验证者计算的每一轮 CIP-0104 总量。
+按轮次的数据同样无需密钥，位于 `https://api.cctools.network/api/open/network-history/v1/`：`round-issuance.csv` 列出每一轮按类别的发行量，某一天的发行列即为从 `first_round` 到 `last_round` 各轮之和；`rounds.csv` 列出超级验证者计算的 CIP-0104 各轮总量，仅含读取时其 Scan 仍保存的轮次。
 
 一天标题旁边的 **Cite** 按钮会生成带有该日永久链接的引用，页面底部注明了许可证和署名要求。
 
