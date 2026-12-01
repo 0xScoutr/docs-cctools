@@ -95,6 +95,8 @@ Estos recursos no necesitan clave ni cuenta, y todos se sirven desde `https://ap
 
 Todo lo demás bajo `/api/v1/public/` necesita una clave.
 
+Para que se te cuente como usuario de los archivos abiertos de arriba, léelos en `/api/open/{family}/v1/c/{tag}/{file}`, donde `{family}` es `network-record`, `network-history` o `network-upgrades`. Recibes el mismo archivo, nunca guardado en la caché del borde, con hasta 10 solicitudes por minuto por IP. Para registrar una etiqueta (de 3 a 32 letras minúsculas, dígitos y guiones), [contáctanos](https://cctools.network/contact) con el nombre y la página de tu proyecto. Los días UTC en que cada etiqueta registrada leyó cada familia están en [`reads.csv`](https://api.cctools.network/api/open/usage/v1/reads.csv), y el método en [`index.json`](https://api.cctools.network/api/open/usage/v1/index.json).
+
 ## Próximos pasos
 
 <CardGroup cols={2}>

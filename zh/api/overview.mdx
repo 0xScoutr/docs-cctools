@@ -88,6 +88,8 @@ curl -H "X-API-Key: cck_your_key_here" \
 
 `/api/v1/public/` 下的其他所有内容都需要密钥。
 
+如果希望被计为上述开放文件的使用者，请通过 `/api/open/{family}/v1/c/{tag}/{file}` 读取，其中 `{family}` 为 `network-record`, `network-history` 或 `network-upgrades`。返回的是同一个文件，不会在边缘缓存，每个 IP 每分钟最多 10 次请求。如需注册标签（3 到 32 个小写字母、数字或连字符），请带上项目名称和页面[联系我们](https://cctools.network/contact)。每个已注册标签读取每个数据族的 UTC 日期见 [`reads.csv`](https://api.cctools.network/api/open/usage/v1/reads.csv)，方法说明见 [`index.json`](https://api.cctools.network/api/open/usage/v1/index.json)。
+
 ## 下一步
 
 <CardGroup cols={2}>
