@@ -95,7 +95,7 @@ Estes recursos não precisam de chave nem de conta, e todos são servidos em `ht
 
 Todo o resto sob `/api/v1/public/` exige uma chave.
 
-Para ser contado como usuário dos arquivos abertos acima, leia-os em `/api/open/{family}/v1/c/{tag}/{file}`, onde `{family}` é `network-record`, `network-history` ou `network-upgrades`. Você recebe o mesmo arquivo, nunca guardado em cache na borda, com até 10 requisições por minuto por IP. Para registrar uma tag (de 3 a 32 letras minúsculas, dígitos e hífens), [fale conosco](https://cctools.network/contact) com o nome e a página do seu projeto. Os dias UTC em que cada tag registrada leu cada família estão em [`reads.csv`](https://api.cctools.network/api/open/usage/v1/reads.csv), e o método em [`index.json`](https://api.cctools.network/api/open/usage/v1/index.json).
+Para ser contado como usuário dos arquivos abertos acima, leia-os em `/api/open/{family}/v1/c/{tag}/{file}`, onde `{family}` é `network-record`, `network-history` ou `network-upgrades`. Só conta um GET de um arquivo de dados: `status.json`, os arquivos de metadados e requisições HEAD não contam. Leituras com tag nunca ficam em cache na borda e têm limite de 10 requisições por minuto por IP. Para registrar uma tag (de 3 a 32 letras minúsculas, dígitos e hífens), [fale conosco](https://cctools.network/contact) com o nome e a página do seu projeto; uma tag não registrada é redirecionada para a URL sem tag. [`reads.csv`](https://api.cctools.network/api/open/usage/v1/reads.csv) lista os dias UTC em que cada tag registrada leu cada família, com as colunas `date`, `tag`, `family` e `recorded_at`, e [`index.json`](https://api.cctools.network/api/open/usage/v1/index.json) traz o método.
 
 ## Próximos passos
 
