@@ -90,7 +90,7 @@ command line client,
 [`@ftptech/canton-agent-wallet`](https://www.npmjs.com/package/@ftptech/canton-agent-wallet).
 These steps follow
 [FTP's agent guide](https://ftp-tech.mintlify.site/x402-agent) and the package's
-README (version 2.3.1, read on 15 October 2026):
+README (version 2.16.1, read on 26 December 2026):
 
 ```bash
 npm i -g @ftptech/canton-agent-wallet@latest
@@ -109,6 +109,9 @@ refuses before it signs anything above it. To pay in USDCx or cETH instead,
 add `--asset USDCx` (or `cETH`) and first opt in to spending that token with
 `CANTON_AGENT_PAYABLE_INSTRUMENTS`, as FTP's guide describes.
 
+If `pay` exits with code 2, the payment was signed but the answer was not a
+success: check `canton-agent-wallet balance` before you pay again.
+
 <Warning>
 The CLI defaults to `canton:testnet`. Without `CANTON_AGENT_NETWORK=canton:mainnet`,
 the payment fails with a network mismatch. The wallet file it creates,
@@ -124,6 +127,7 @@ import { makePayingFetch } from "@ftptech/canton-agent-wallet";
 const payFetch = await makePayingFetch({
   relayUrl: "https://facilitator.ftptech.xyz",
   network: "canton:mainnet",
+  maxPaymentValue: "0.1", // the most CC one payment may cost
 });
 
 const res = await payFetch("https://api.cctools.network/api/v1/x402/markets/tickers");

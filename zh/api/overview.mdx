@@ -38,7 +38,7 @@ curl -H "X-API-Key: cck_your_key_here" \
 ```json
 {
   "data": { "...": "..." },
-  "pagination": { "limit": 50, "offset": 0, "total": 491 },
+  "pagination": { "limit": 50, "offset": 0, "total": 837 },
   "meta": { "tier": "pro", "rate_limit_remaining": 60, "daily_limit_remaining": 999 }
 }
 ```
@@ -50,9 +50,8 @@ curl -H "X-API-Key: cck_your_key_here" \
 - `meta.daily_limit_remaining`：按你的套餐每日上限，今天还剩多少次调用；套餐没有每日上限时为 `null`。
 
 错误响应为 `{ "error": "message", "code": "..." }`，HTTP 状态码为
-`400`、`401`、`403`、`404`、`422`、`429`、`500`、`502` 或 `503`；每个状态码的含义见[认证](/zh/api/authentication)中的表格。
-带有 `warming_up` 代码的 `503` 表示由 cron 预热的数据集处于冷缓存状态：
-请在一分钟后重试，而不要将其视为空结果。
+`400`、`401`、`403`、`404`、`422`、`429`、`500` 或 `503`；每个状态码的含义见[认证](/zh/api/authentication)中的表格。
+`503` 从不表示空结果：请重试。
 
 ## 套餐一览
 

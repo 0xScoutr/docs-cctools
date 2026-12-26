@@ -5,7 +5,7 @@ description: "De onde o CCTools obtém seus dados, as categorias de provedores p
 
 ## Como o CCTools obtém seus dados
 
-O CCTools reúne várias classes diferentes de dados para que tudo o que você vê - preços, atividade on-chain, métricas de DeFi e sinais do ecossistema - fique em um só lugar. Em vez de depender de uma única fonte, combinamos múltiplas categorias de provedores e as reconciliamos, de modo que uma falha ou uma lacuna em uma fonte não deixe uma página em branco ou desatualizada.
+O CCTools reúne várias classes diferentes de dados para que tudo o que você vê - preços, atividade on-chain, métricas de DeFi e sinais do ecossistema - fique em um só lugar.
 
 As principais categorias das quais extraímos dados são:
 
@@ -13,8 +13,6 @@ As principais categorias das quais extraímos dados são:
 - **Oráculos de preço** - Provedores de dados de mercado que fornecem o preço da CC, o market cap, o volume de 24h e o suprimento circulante.
 - **Agregadores de TVL e DeFi** - Fontes que acompanham o valor total bloqueado, a liquidez e métricas a nível de protocolo nos apps de DeFi da Canton.
 - **APIs sociais e de comunidade** - APIs públicas usadas para sinais de engajamento e verificação de tarefas de campanhas (por exemplo, confirmar um follow ou um retweet no X).
-
-Nós as descrevemos propositalmente por categoria. A combinação exata de provedores por trás de cada uma evolui à medida que o ecossistema e a nossa infraestrutura amadurecem.
 
 ## Dados de preço
 
@@ -28,7 +26,7 @@ Os dados da rede vêm do Canton Scan e da Loop Data:
 
 - **O registro diário** - derivado do Canton Scan, uma linha por dia UTC: oferta, emissão e a sua divisão entre recompensas de apps, de validadores e de super validadores, featured app rights, licenças de validador, super validadores e o limite de votação
 - **O estado de governança** - lido a cada hora do Canton Scan: as taxas, o cronograma de emissão, os super validadores com os seus pesos e votos de preço, e as propostas
-- **Burn** - a série de burn da Loop Data, até o registro diário medir o burn
+- **Burn** - o burn do Canton Scan, por dia UTC, fora do registro até o registro medi-lo
 
 Cada bloco de uma página informa a sua fonte e quando foi lido. Veja [O registro diário](/pt/network/network-stats).
 

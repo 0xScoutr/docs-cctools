@@ -41,7 +41,7 @@ Successful responses share one shape:
 ```json
 {
   "data": { "...": "..." },
-  "pagination": { "limit": 50, "offset": 0, "total": 491 },
+  "pagination": { "limit": 50, "offset": 0, "total": 837 },
   "meta": { "tier": "pro", "rate_limit_remaining": 60, "daily_limit_remaining": 999 }
 }
 ```
@@ -53,10 +53,9 @@ Successful responses share one shape:
 - `meta.daily_limit_remaining`: the calls you have left today under your plan's daily cap; `null` when your plan has none.
 
 Errors are `{ "error": "message", "code": "..." }` with an HTTP status of
-`400`, `401`, `403`, `404`, `422`, `429`, `500`, `502`, or `503`; the table in
-[Authentication](/api/authentication) says what each means. A `503` with code `warming_up` means a
-cron-warmed dataset has a cold cache: retry in a minute rather than treating it
-as an empty result.
+`400`, `401`, `403`, `404`, `422`, `429`, `500`, or `503`; the table in
+[Authentication](/api/authentication) says what each means. A `503` is never an
+empty result: retry it.
 
 ## Plans at a glance
 

@@ -167,8 +167,9 @@ exception: it does count down.
 | `429` | `rate_limited` | Over your per-minute limit. Retry after the header. |
 | `429` | `daily_limit` | Over your daily cap. Retry after 00:00 UTC. |
 | `500` | `internal` / `query_failed` | Our fault. Safe to retry. |
-| `502` | `upstream_unavailable` | A market data source we depend on is down. |
-| `503` | `warming_up` | A cron-warmed dataset has a cold cache. Retry in a minute; this is not an empty result. |
+| `503` | `warming_up` | The dataset is not loaded yet. Retry in a minute; this is not an empty result. |
+| `503` | `stale` | The source has not refreshed for over an hour (pools endpoints). `Retry-After` says when to try again. |
+| `503` | `unavailable` | The data could not be read just now. Retry shortly. |
 
 Most errors carry `{ "error": "...", "code": "..." }`, but the `code` is
 specific to the endpoint rather than drawn from a fixed list. **Branch on the

@@ -10,17 +10,19 @@ description: "Swap Canton tokens from your Loop wallet, move USDC between Ethere
 [Swap](https://cctools.network/markets/swap) swaps Canton tokens from your Loop wallet. You need a CCTools account, a Loop wallet linked to it and a computer: swaps from a phone come later. The first time, you accept the swap terms once.
 
 1. Pick the token you pay and the token you receive. Each selector lists every token the swap trades, with your balance.
-2. Type an amount. **Routes available** lists each open venue's quote after the fees it states. **Best** marks the route that can be counted on to give the most and comes first. With more than one route open, you pick one; a venue still to open shows **Coming soon**.
+2. Type an amount. **Routes available** lists the quotes of Cantex Connect and OneSwap after the fees each states, starting on the one that gives you more; you can pick the other. **Max slippage** sets the least you accept.
 3. Press **Review swap**.
 4. Check the transfer in Loop and approve it there before the quote expires.
 
 **Your swaps** lists your swaps and how each one ended.
 
-On Cantex, your wallet sends the token you pay to Cantex's swap address with a memo naming the token you want. Cantex fills a swap in one transaction or not at all, usually within seconds, and can take until the transfer's deadline, 15 minutes after you review it. If Cantex does not take it by then, it stays locked in your wallet until you withdraw it in Loop.
+**On Cantex**, your wallet sends the token you pay to Cantex's swap address, with a memo naming the token you want and the least you accept. Cantex fills the swap in one transaction or not at all, usually within seconds and at most 15 minutes after you review it. If it does not, the amount stays locked until you withdraw it in Loop. Your wallet needs a receive pre-approval for the token you pay. Cantex charges its own fee, which varies, and a percentage swap fee, both in the quote, and shares part of its fee with CCTools.
 
-Fees: Cantex charges a fixed fee and a percentage fee, both stated in each quote, and shares part of its fee with CCTools; the quote is the same with or without CCTools' code. The network fee is Loop's, taken from your Fee Balance in Loop. A quote is not reserved: the venue fills at its price when it accepts your transfer.
+**On OneSwap**, your wallet sends the token you pay to a deposit address issued for that swap, with no memo. OneSwap takes its network fee from the deposit, the same at any amount, so it weighs most on a small swap; its platform fee can include a CCTools share. You receive at least the minimum, or OneSwap sends the deposit back.
 
-CCTools keeps a private record of each swap (the amounts, the quote and the transaction ids, none of your party ids) for support. CC transfers are public on Scan.
+On both, Loop's network fee comes from your Fee Balance in Loop and is not returned. A quote is not reserved.
+
+CCTools keeps a private record of each swap (the amounts, the quote and the transaction ids, none of your party ids) for support. For a OneSwap swap, it sends OneSwap the tokens, the amount, the pool, the minimum and a reference of its own, none of your ids. CC transfers are public on Scan.
 
 ## Bridge
 

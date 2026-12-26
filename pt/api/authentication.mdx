@@ -170,8 +170,9 @@ sinal real de recuo. `daily_limit_remaining` é a exceção: ele conta para baix
 | `429` | `rate_limited` | Acima do seu limite por minuto. Tente de novo após o cabeçalho. |
 | `429` | `daily_limit` | Acima do seu limite diário. Tente de novo depois das 00:00 UTC. |
 | `500` | `internal` / `query_failed` | Culpa nossa. Seguro tentar de novo. |
-| `502` | `upstream_unavailable` | Uma fonte de dados de mercado da qual dependemos está fora do ar. |
-| `503` | `warming_up` | Um conjunto de dados aquecido por cron está com cache frio. Tente de novo em um minuto; isto não é um resultado vazio. |
+| `503` | `warming_up` | O conjunto de dados ainda não foi carregado. Tente de novo em um minuto; isto não é um resultado vazio. |
+| `503` | `stale` | A fonte está há mais de uma hora sem atualizar (endpoints de pools). O `Retry-After` diz quando tentar de novo. |
+| `503` | `unavailable` | Não foi possível ler os dados agora. Tente de novo em instantes. |
 
 A maioria dos erros traz `{ "error": "...", "code": "..." }`, mas o `code` é
 específico do endpoint, e não retirado de uma lista fixa. **Ramifique pelo

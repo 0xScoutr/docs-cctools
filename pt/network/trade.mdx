@@ -10,17 +10,19 @@ description: "Troque tokens da Canton a partir da sua carteira Loop, mova USDC e
 O [Swap](https://cctools.network/markets/swap) troca tokens da Canton a partir da sua carteira Loop. Você precisa de uma conta da CCTools, de uma carteira Loop vinculada a ela e de um computador: swaps pelo celular vêm depois. Na primeira vez, você aceita os termos do swap, uma única vez.
 
 1. Escolha o token que você paga e o token que você recebe. Cada seletor lista todos os tokens que o swap negocia, com o seu saldo.
-2. Digite um valor. **Routes available** lista a cotação de cada local aberto depois das taxas que ele informa. **Best** marca a rota com a qual se pode contar para render mais, e ela vem primeiro. Com mais de uma rota aberta, você escolhe uma; um local que ainda vai abrir mostra **Coming soon**.
+2. Digite um valor. **Routes available** lista as cotações da Cantex Connect e da OneSwap depois das taxas que cada uma informa, começando pela que rende mais para você; você pode escolher a outra. **Max slippage** define o mínimo que você aceita.
 3. Clique em **Review swap**.
 4. Confira a transferência na Loop e aprove-a lá antes de a cotação expirar.
 
 **Your swaps** lista os seus swaps e como cada um terminou.
 
-Na Cantex, a sua carteira envia o token que você paga para o endereço de swap da Cantex, com um memo que nomeia o token que você quer. A Cantex executa um swap numa única transação ou não o executa, em geral em segundos, e pode levar até o prazo da transferência, 15 minutos depois de você revisar o swap. Se a Cantex não a aceitar até lá, ela fica bloqueada na sua carteira até você retirá-la na Loop.
+**Na Cantex**, a sua carteira envia o token que você paga para o endereço de swap da Cantex, com um memo que nomeia o token que você quer e o mínimo que você aceita. A Cantex executa o swap numa única transação ou não o executa, em geral em segundos e no máximo 15 minutos depois de você revisá-lo. Se não executar, o valor fica bloqueado até você retirá-lo na Loop. A sua carteira precisa de uma pré-aprovação de recebimento para o token que você paga. A Cantex cobra uma taxa própria, que varia, e uma taxa percentual do swap, as duas na cotação, e divide parte da sua taxa com a CCTools.
 
-Taxas: a Cantex cobra uma taxa fixa e uma taxa percentual, as duas informadas em cada cotação, e divide parte da sua taxa com a CCTools; a cotação é a mesma com ou sem o código da CCTools. A taxa de rede é da Loop, tirada do seu Fee Balance na Loop. Uma cotação não é reservada: o local executa ao seu preço quando aceita a sua transferência.
+**Na OneSwap**, a sua carteira envia o token que você paga para um endereço de depósito criado para aquele swap, sem memo. A OneSwap desconta do depósito a sua taxa de rede, igual para qualquer valor, então ela pesa mais num swap pequeno; a taxa de plataforma dela pode incluir uma parte para a CCTools. Você recebe pelo menos o mínimo, ou a OneSwap devolve o depósito.
 
-A CCTools guarda um registro privado de cada swap (os valores, a cotação e os ids das transações, nenhum dos seus party ids) para suporte. As transferências de CC são públicas no Scan.
+Nas duas, a taxa de rede da Loop sai do seu Fee Balance na Loop e não é devolvida. Uma cotação não é reservada.
+
+A CCTools guarda um registro privado de cada swap (os valores, a cotação e os ids das transações, nenhum dos seus party ids) para suporte. Para um swap na OneSwap, ela envia à OneSwap os tokens, o valor, a pool, o mínimo e uma referência própria, nenhum dos seus ids. As transferências de CC são públicas no Scan.
 
 ## Bridge
 

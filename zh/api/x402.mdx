@@ -71,7 +71,7 @@ curl -s -D - -o /dev/null "https://api.cctools.network/api/v1/x402/markets/ticke
 
 ## 从智能体付款
 
-运营该 facilitator 的 FTP 发布了一个自托管的智能体钱包及其命令行客户端 [`@ftptech/canton-agent-wallet`](https://www.npmjs.com/package/@ftptech/canton-agent-wallet)。以下步骤依据 [FTP 的智能体指南](https://ftp-tech.mintlify.site/x402-agent) 和该包的 README（版本 2.3.1，于 2026 年 10 月 15 日查阅）：
+运营该 facilitator 的 FTP 发布了一个自托管的智能体钱包及其命令行客户端 [`@ftptech/canton-agent-wallet`](https://www.npmjs.com/package/@ftptech/canton-agent-wallet)。以下步骤依据 [FTP 的智能体指南](https://ftp-tech.mintlify.site/x402-agent) 和该包的 README（版本 2.16.1，于 2026 年 12 月 26 日查阅）：
 
 ```bash
 npm i -g @ftptech/canton-agent-wallet@latest
@@ -86,6 +86,8 @@ canton-agent-wallet pay --max 0.1 https://api.cctools.network/api/v1/x402/market
 
 `pay` 读取 `402`，为其中一个条目付款并打印响应。`--max` 限制单次付款的最高金额，除非你选择其他资产，否则以 CC 计；超出这个金额时，钱包会在签名之前拒绝。若要改用 USDCx 或 cETH 付款，请加上 `--asset USDCx`（或 `cETH`），并先按照 FTP 指南的说明，通过 `CANTON_AGENT_PAYABLE_INSTRUMENTS` 同意花费该代币。
 
+如果 `pay` 以代码 2 退出，说明付款已签名，但响应不成功：再次付款前，请先运行 `canton-agent-wallet balance` 检查余额。
+
 <Warning>
 CLI 默认使用 `canton:testnet`。如果没有设置 `CANTON_AGENT_NETWORK=canton:mainnet`，付款会因网络不匹配而失败。它创建的钱包文件 `~/.canton-agent/wallet.json` 保存着你资金的密钥：请务必备份。
 </Warning>
@@ -98,6 +100,7 @@ import { makePayingFetch } from "@ftptech/canton-agent-wallet";
 const payFetch = await makePayingFetch({
   relayUrl: "https://facilitator.ftptech.xyz",
   network: "canton:mainnet",
+  maxPaymentValue: "0.1", // 单次付款最多花费的 CC
 });
 
 const res = await payFetch("https://api.cctools.network/api/v1/x402/markets/tickers");

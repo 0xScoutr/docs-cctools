@@ -5,9 +5,9 @@ description: "Las páginas Validators, Super validators, Featured apps, Governan
 
 ## Validators
 
-**Validators**, en [cctools.network/validators](https://cctools.network/validators), empieza por el día más reciente del registro diario: **Validator licenses**, **Validator rewards** y el **Reward per CC of coupon**, junto al número de **Super validators** del estado de gobernanza, leído cada hora, y un gráfico de las licencias de validador por día. Una licencia no dice nada sobre si su validador estuvo activo.
+**Validators**, en [cctools.network/validators](https://cctools.network/validators), empieza por **Validator licenses**, **Validator rewards**, los validadores activos en los últimos 7 días y el número de **Super validators**, y sigue con un gráfico de las licencias por día.
 
-El **Validator rewards ranking** lista cada party de validador con licencia por sus recompensas de validador de los últimos 30 días UTC completos, o de toda su vida, a partir de Loop Data, medidas una vez al día. Puedes buscar en él y filtrarlo por supervalidadores o por los demás, y por parties vinculadas o no a un proyecto del directorio. Cada fila muestra su posición, su proyecto cuando el directorio vincula uno, sus recompensas en CC y su parte del período. El ranking se descarga en CSV, y cada party abre una página propia.
+El **Validator rewards ranking** lista cada party de validador con licencia por sus recompensas de validador de los últimos 30 días UTC completos, o de toda su vida, a partir de Loop Data, medidas una vez al día. Puedes buscar en él y filtrarlo por supervalidadores o por los demás, y por parties vinculadas o no a un proyecto del directorio. Cada fila muestra su posición, su proyecto cuando el directorio vincula uno, sus recompensas en CC, su parte del período, su versión de software y el último día en que estuvo activo. El ranking se descarga en CSV, y cada party abre una página propia.
 
 ## Super validators
 
@@ -21,7 +21,7 @@ Cada supervalidador emite un voto, sea cual sea su peso, y las recompensas de su
 
 ## Governance
 
-**Governance**, en [cctools.network/governance](https://cctools.network/governance), sigue las propuestas que votan los supervalidadores: las votaciones en curso, la lista de propuestas tal como la guarda Canton Scan (**Open**, **Executed**, **Rejected** o **Expired**) con una búsqueda por solicitante, app o motivo, los supervalidadores, el reference price y sus votos junto al precio de mercado, el umbral de votación y los resultados. La tasa de aprobación cuenta las propuestas ejecutadas entre las decididas.
+**Governance**, en [cctools.network/governance](https://cctools.network/governance), sigue las propuestas que votan los supervalidadores: las votaciones en curso, la lista de propuestas tal como la guarda Canton Scan (**Open**, **Executed**, **Rejected** o **Expired**) con una búsqueda por solicitante, app o motivo, los supervalidadores, el **SV reference vote** junto al precio de mercado, el umbral de votación y los resultados. La tasa de aprobación cuenta las propuestas ejecutadas entre las decididas.
 
 Las propuestas, los resúmenes de los solicitantes, cada voto, los supervalidadores, sus pesos y sus votos de precio vienen de Canton Scan; las horas de apertura que Scan todavía no da para las propuestas más antiguas son una copia única de Loop Data (antes Lighthouse). Los CIP y su estado son públicos en [github.com/canton-foundation/cips](https://github.com/canton-foundation/cips).
 

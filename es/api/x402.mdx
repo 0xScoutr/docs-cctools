@@ -92,7 +92,7 @@ y un cliente de línea de comandos,
 [`@ftptech/canton-agent-wallet`](https://www.npmjs.com/package/@ftptech/canton-agent-wallet).
 Estos pasos siguen la
 [guía de agentes de FTP](https://ftp-tech.mintlify.site/x402-agent) y el README
-del paquete (versión 2.3.1, leído el 15 de octubre de 2026):
+del paquete (versión 2.16.1, leído el 26 de diciembre de 2026):
 
 ```bash
 npm i -g @ftptech/canton-agent-wallet@latest
@@ -111,6 +111,9 @@ niega antes de firmar cualquier importe superior. Para pagar en USDCx o cETH,
 añade `--asset USDCx` (o `cETH`) y antes autoriza el gasto de ese token con
 `CANTON_AGENT_PAYABLE_INSTRUMENTS`, como describe la guía de FTP.
 
+Si `pay` termina con el código 2, el pago se firmó pero la respuesta no fue un
+éxito: revisa `canton-agent-wallet balance` antes de volver a pagar.
+
 <Warning>
 El CLI usa `canton:testnet` por defecto. Sin `CANTON_AGENT_NETWORK=canton:mainnet`,
 el pago falla por una red que no coincide. El archivo de billetera que crea,
@@ -127,6 +130,7 @@ import { makePayingFetch } from "@ftptech/canton-agent-wallet";
 const payFetch = await makePayingFetch({
   relayUrl: "https://facilitator.ftptech.xyz",
   network: "canton:mainnet",
+  maxPaymentValue: "0.1", // el máximo de CC que puede costar un pago
 });
 
 const res = await payFetch("https://api.cctools.network/api/v1/x402/markets/tickers");

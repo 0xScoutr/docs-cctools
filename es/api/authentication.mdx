@@ -171,8 +171,9 @@ retroceso. `daily_limit_remaining` es la excepción: ese sí cuenta hacia atrás
 | `429` | `rate_limited` | Por encima de tu límite por minuto. Reintenta después del header. |
 | `429` | `daily_limit` | Por encima de tu tope diario. Reintenta después de las 00:00 UTC. |
 | `500` | `internal` / `query_failed` | Culpa nuestra. Es seguro reintentar. |
-| `502` | `upstream_unavailable` | Una fuente de datos de mercado de la que dependemos está caída. |
-| `503` | `warming_up` | Un conjunto de datos precalentado por cron tiene la caché fría. Reintenta en un minuto; esto no es un resultado vacío. |
+| `503` | `warming_up` | El conjunto de datos todavía no está cargado. Reintenta en un minuto; esto no es un resultado vacío. |
+| `503` | `stale` | La fuente lleva más de una hora sin actualizarse (endpoints de pools). `Retry-After` dice cuándo volver a intentarlo. |
+| `503` | `unavailable` | Los datos no se pudieron leer en este momento. Reintenta en breve. |
 
 La mayoría de los errores llevan `{ "error": "...", "code": "..." }`, pero el
 `code` es específico del endpoint y no sale de una lista fija. **Ramifica según

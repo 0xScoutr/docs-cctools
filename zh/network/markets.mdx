@@ -11,7 +11,7 @@ description: "Markets 概览、恐惧与贪婪、代币及其页面、launchpad�
 
 **Canton markets today** 把代币市场集中在一个页面上：CC 的价格和供应量变化、市值、交易量、流动性以及按场所划分的市场，然后是恐惧与贪婪、24 小时内波动最大的代币、流动性最高的代币、新发行、场所、交易最活跃的交易对、最近 7 天首次出现的代币，以及各领域。
 
-**Most voted this week** 位于概览页和 Tokens 页面的开头：本周主表中获得 **Up** 票最多的十个代币，每个都显示价格、24 小时变化和票数。
+**Most voted this week** 位于概览页和 Tokens 页面的开头：本周主表中获得 **Up** 票最多的十个代币（至少 3 票），每个都显示价格、24 小时变化和票数。
 
 涨幅榜和跌幅榜需要 1,000 美元的流动性。新发行的代币无需许可、未经 CCTools 审核，并与主表及其总计分开列出。
 
@@ -23,9 +23,9 @@ description: "Markets 概览、恐惧与贪婪、代币及其页面、launchpad�
 
 ## 代币
 
-[Tokens](https://cctools.network/markets/tokens) 列出 Canton 各场所上的代币，显示价格、24 小时变化、市值或 FDV、交易量、流动性以及 0 到 100 的 **Liquidity score**。可以按类型和场所筛选，只保留 **Priced only** 或 **Known issuer only**，为某项数值设定范围，并选择显示的列。星标可把代币加入你的收藏，旁边的心形图标会打开本周的投票。
+[Tokens](https://cctools.network/markets/tokens) 列出 Canton 各场所上的代币，显示价格、24 小时、7 天和 30 天变化、市值或 FDV、交易量、流动性以及 0 到 100 的 **Liquidity score**。可以在 **Top**、**Favorites**、**Gainers**、**Losers**、**Most liquid** 和 **New** 之间切换，按类型和场所筛选，只保留 **Priced only** 或 **Known issuer only**，为某项数值设定范围，并选择显示的列。星标可把代币加入你的收藏，旁边的心形图标会打开本周的投票。
 
-代币页面显示其价格图表、交易场所（每个场所的价格与 reference price 的差距、2% 以内的深度及 24 小时交易量）、其供应量随时间的变化，以及 **Ledger identity**：admin party、instrument id、小数位数和 registry。当另一个代币使用相同的符号时，页面会提示：依赖它之前请先核对 admin party。**Favorite**、**Alert**，以及在兑换支持该代币交易时的 **Swap**，位于页面顶部，换算器可以把一个数量换算成美元或其他货币。
+代币页面显示其价格图表、交易场所（每个场所的价格与 reference price 的差距、2% 以内的深度及 24 小时交易量）、其供应量随时间的变化，以及 **Ledger identity**：admin party、instrument id、小数位数和 registry。当另一个代币使用相同的符号时，页面会提示：依赖它之前请先核对 admin party。**Favorite**、**Alert**（在 Canton Coin 的页面上为 **Price alert**），以及在兑换支持该代币交易时的 **Swap**，位于页面顶部，换算器可以把一个数量换算成美元或其他货币。
 
 代币页面上的每周投票每周一次接受 Verified 成员的一票，**Up** 或 **Down**，按 UTC 从周一到周一计算。投票一旦提交即为最终。当这一周和上一周已有票数时，卡片会显示这一周和上一周的分布；进入本周前十的代币会显示其名次。
 
@@ -47,16 +47,16 @@ description: "Markets 概览、恐惧与贪婪、代币及其页面、launchpad�
 
 - **Protocols** - 每个协议的 TVL、7 天变化、在总量中的占比、类别和来源，并按 DefiLlama 是否计入分组：计入总量的、跨链桥、被 DefiLlama 排除的，以及不在 DefiLlama 上、由 CCTools 自行读取的协议
 - **Lending rates on Alpend** - 存款和借款 APY、存入量、借出量以及借出比例，数据来自 CCTools 每 5 分钟读取一次的数据源
-- **Pools** - Tradecraft、Pool Party（Send）和 OneSwap 的资金池，由于每个场所以各自的方式计量费用和交易量，因此按场所分组，显示 TVL、每日交易量、费率和费用 APR。可以按场所和资金池规模筛选（默认显示 1,000 美元及以上）。CCTools 目前还未读取 Cantex 的资金池列表，因此 Cantex 的 TVL 采用 DefiLlama 的数据，显示在 Protocols 中
+- **Pools** - Cantex、Tradecraft、Pool Party（Send）和 OneSwap 的资金池，由于每个场所以各自的方式计量费用和交易量，因此按场所分组，显示 TVL、每日交易量、费率和费用 APR。OneSwap 不公布兑换历史，因此其交易量和费用 APR 为空。可以按场所和资金池规模筛选（默认显示 1,000 美元及以上）
 
 ## 代币化资产
 
-- **Issued on the network**（人工维护）- 每个代币在 Temple 上的存入量、在 Tradecraft 资金池中的数量，以及它代表的资产
-- **Issuers** - 每个发行方的类别、你可以用它做什么以及公开数据显示了什么，分为：仅有价格敞口而没有该资产的代币、已在 Canton 上线但按设计保持私密、已宣布但尚无公开信息，以及已上架
+- **Issued on the network**（人工维护）- 每个代币的 24 小时交易量、价格、在 Canton 上的供应量及其代表的资产，然后是 Canton 资金池中的数量
+- **Issuers** - 每个发行方的类别、你可以用它做什么以及公开数据显示了什么，分为：仅有价格敞口而没有该资产的代币、已在 Canton 上线但按设计保持私密、已宣布，以及同样在 Canton 上
 
 ## 稳定币
 
-每种稳定币在 Canton 上的供应量、类型、锚定对象、在 Canton 上的交易场所和状态，分为：桥接到 Canton 的、在 Canton 上发行的，以及已宣布但尚未上线的。可以按类型筛选，并按供应量排序。
+每种稳定币在 Canton 上的供应量、类型、锚定对象、在 Canton 上的交易场所和状态，分为：桥接到 Canton 的、在 Canton 上发行的、在多条链上发行的，以及已宣布的。可以按类型筛选，并按供应量或价格排序。
 
 ## 跨链桥
 

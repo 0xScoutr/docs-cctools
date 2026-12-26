@@ -5,7 +5,7 @@ description: "De dónde obtiene CCTools sus datos, las categorías de proveedore
 
 ## Cómo CCTools obtiene sus datos
 
-CCTools reúne varias clases distintas de datos para que todo lo que ves - precios, actividad on-chain, métricas de DeFi y señales del ecosistema - viva en un solo lugar. En lugar de depender de una única fuente, combinamos múltiples categorías de proveedores y las reconciliamos, de modo que un fallo o un hueco en una fuente no deje una página en blanco o desactualizada.
+CCTools reúne varias clases distintas de datos para que todo lo que ves - precios, actividad on-chain, métricas de DeFi y señales del ecosistema - viva en un solo lugar.
 
 Las principales categorías de las que nos nutrimos son:
 
@@ -13,8 +13,6 @@ Las principales categorías de las que nos nutrimos son:
 - **Oráculos de precios** - Proveedores de datos de mercado que aportan el precio de CC, la capitalización de mercado, el volumen de 24h y el suministro circulante.
 - **Agregadores de TVL y DeFi** - Fuentes que rastrean el valor total bloqueado, la liquidez y las métricas a nivel de protocolo en las apps de DeFi de Canton.
 - **APIs sociales y de comunidad** - APIs públicas usadas para señales de interacción y verificación de tareas de campañas (por ejemplo, confirmar un seguimiento o un retweet en X).
-
-Las describimos a propósito por categoría. La combinación exacta de proveedores detrás de cada una evoluciona a medida que el ecosistema y nuestra infraestructura maduran.
 
 ## Datos de precios
 
@@ -28,7 +26,7 @@ Los datos de la red vienen de Canton Scan y de Loop Data:
 
 - **El registro diario** - derivado de Canton Scan, una fila por día UTC: suministro, emisión y su reparto entre recompensas de apps, de validadores y de supervalidadores, featured app rights, licencias de validador, supervalidadores y el umbral de votación
 - **El estado de gobernanza** - leído cada hora de Canton Scan: las comisiones, el calendario de emisión, los supervalidadores con sus pesos y sus votos de precio, y las propuestas
-- **Burn** - la serie de burn de Loop Data, hasta que el registro diario mida el burn
+- **Burn** - el burn de Canton Scan, por día UTC, fuera del registro hasta que el registro lo mida
 
 Cada bloque de una página indica su fuente y cuándo se leyó. Consulta [El registro diario](/es/network/network-stats).
 

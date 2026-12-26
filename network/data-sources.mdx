@@ -5,7 +5,7 @@ description: "Where CCTools gets its data, the categories of providers behind it
 
 ## How CCTools Sources Data
 
-CCTools brings together several different classes of data so that everything you see - prices, on-chain activity, DeFi metrics, and ecosystem signals - lives in one place. Rather than relying on any single source, we combine multiple provider categories and reconcile them, so a hiccup or gap in one feed doesn't leave a page blank or stale.
+CCTools brings together several different classes of data so that everything you see - prices, on-chain activity, DeFi metrics, and ecosystem signals - lives in one place.
 
 The main categories we draw from are:
 
@@ -13,8 +13,6 @@ The main categories we draw from are:
 - **Price oracles** - Market-data providers that supply the CC price, market cap, 24h volume, and circulating supply.
 - **TVL & DeFi aggregators** - Sources that track total value locked, liquidity, and protocol-level metrics across Canton DeFi apps.
 - **Social & community APIs** - Public APIs used for engagement signals and campaign task verification (for example, confirming an X follow or retweet).
-
-We intentionally describe these by category. The exact mix of providers behind each one evolves as the ecosystem and our infrastructure mature.
 
 ## Price Data
 
@@ -28,7 +26,7 @@ Network data comes from Canton Scan and Loop Data:
 
 - **The daily record** - derived from Canton Scan, one row per UTC day: supply, issuance and its split between app, validator and super validator rewards, featured app rights, validator licenses, super validators and the voting threshold
 - **The governance state** - read every hour from Canton Scan: the fees, the issuance schedule, the super validators with their weights and price votes, and the proposals
-- **Burn** - Loop Data's burn series, until the daily record measures burn
+- **Burn** - Canton Scan's burn, by UTC day, outside the record until the record measures it
 
 Each block on a page names its source and when it was read. See [The Daily Record](/network/network-stats).
 

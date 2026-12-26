@@ -40,7 +40,7 @@ Las respuestas correctas comparten una misma forma:
 ```json
 {
   "data": { "...": "..." },
-  "pagination": { "limit": 50, "offset": 0, "total": 491 },
+  "pagination": { "limit": 50, "offset": 0, "total": 837 },
   "meta": { "tier": "pro", "rate_limit_remaining": 60, "daily_limit_remaining": 999 }
 }
 ```
@@ -52,10 +52,9 @@ Las respuestas correctas comparten una misma forma:
 - `meta.daily_limit_remaining`: las llamadas que te quedan hoy bajo el tope diario de tu plan; `null` cuando tu plan no tiene ninguno.
 
 Los errores son `{ "error": "message", "code": "..." }` con un estado HTTP
-`400`, `401`, `403`, `404`, `422`, `429`, `500`, `502` o `503`; la tabla de
-[Autenticación](/es/api/authentication) explica qué significa cada uno. Un `503` con el código `warming_up` significa que
-un conjunto de datos precalentado por cron tiene la caché fría: reinténtalo en un minuto
-en lugar de tratarlo como un resultado vacío.
+`400`, `401`, `403`, `404`, `422`, `429`, `500` o `503`; la tabla de
+[Autenticación](/es/api/authentication) explica qué significa cada uno. Un `503`
+nunca es un resultado vacío: reinténtalo.
 
 ## Los planes de un vistazo
 

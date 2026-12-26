@@ -10,17 +10,19 @@ description: "Intercambia tokens de Canton desde tu billetera Loop, mueve USDC e
 [Swap](https://cctools.network/markets/swap) intercambia tokens de Canton desde tu billetera Loop. Necesitas una cuenta de CCTools, una billetera Loop vinculada a ella y una computadora: los swaps desde un teléfono llegan más adelante. La primera vez, aceptas los términos del swap, una sola vez.
 
 1. Elige el token que pagas y el token que recibes. Cada selector lista todos los tokens que negocia el swap, con tu saldo.
-2. Escribe una cantidad. **Routes available** lista la cotización de cada sitio abierto después de las comisiones que indica. **Best** marca la ruta con la que se puede contar para dar más, y va primero. Con más de una ruta abierta, eliges una; un sitio que aún no abre muestra **Coming soon**.
+2. Escribe una cantidad. **Routes available** lista las cotizaciones de Cantex Connect y OneSwap después de las comisiones que indica cada uno, y empieza en la que te da más; puedes elegir la otra. **Max slippage** fija el mínimo que aceptas.
 3. Pulsa **Review swap**.
 4. Revisa la transferencia en Loop y apruébala allí antes de que venza la cotización.
 
 **Your swaps** lista tus swaps y cómo terminó cada uno.
 
-En Cantex, tu billetera envía el token que pagas a la dirección de swap de Cantex, con un memo que nombra el token que quieres. Cantex ejecuta un swap en una sola transacción o no lo ejecuta, normalmente en segundos, y puede tardar hasta el plazo de la transferencia, 15 minutos después de que revisas el swap. Si Cantex no la acepta para entonces, queda bloqueada en tu billetera hasta que la retiras en Loop.
+**En Cantex**, tu billetera envía el token que pagas a la dirección de swap de Cantex, con un memo que nombra el token que quieres y el mínimo que aceptas. Cantex ejecuta el swap en una sola transacción o no lo ejecuta, normalmente en segundos y como máximo 15 minutos después de que lo revisas. Si no lo ejecuta, el importe queda bloqueado hasta que lo retiras en Loop. Tu billetera necesita una preaprobación de recepción para el token que pagas. Cantex cobra su propia comisión, que varía, y una comisión porcentual del swap, ambas en la cotización, y comparte parte de su comisión con CCTools.
 
-Comisiones: Cantex cobra una comisión fija y una comisión porcentual, ambas indicadas en cada cotización, y comparte parte de su comisión con CCTools; la cotización es la misma con o sin el código de CCTools. La comisión de red es de Loop, y sale de tu Fee Balance en Loop. Una cotización no se reserva: el sitio ejecuta a su precio cuando acepta tu transferencia.
+**En OneSwap**, tu billetera envía el token que pagas a una dirección de depósito creada para ese swap, sin memo. OneSwap descuenta del depósito su comisión de red, igual para cualquier importe, así que pesa más en un swap pequeño; su comisión de plataforma puede incluir una parte para CCTools. Recibes al menos el mínimo, o OneSwap devuelve el depósito.
 
-CCTools guarda un registro privado de cada swap (los importes, la cotización y los ids de transacción, ninguno de tus party ids) para soporte. Las transferencias de CC son públicas en Scan.
+En ambos, la comisión de red de Loop sale de tu Fee Balance en Loop y no se devuelve. Una cotización no se reserva.
+
+CCTools guarda un registro privado de cada swap (los importes, la cotización y los ids de transacción, ninguno de tus party ids) para soporte. Para un swap en OneSwap, le envía a OneSwap los tokens, el importe, la pool, el mínimo y una referencia propia, ninguno de tus ids. Las transferencias de CC son públicas en Scan.
 
 ## Bridge
 
