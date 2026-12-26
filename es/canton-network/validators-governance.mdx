@@ -1,38 +1,38 @@
 ---
 title: "Validadores y Gobernanza"
-description: "Las páginas Validators, Super validators, Featured apps, Governance, Upgrades y Dev Fund del menú Network."
+description: "Las páginas Validadores, Super Validators, Featured Apps, Gobernanza, Mejoras y Dev Fund del menú Red."
 ---
 
-## Validators
+## Validadores
 
-**Validators**, en [cctools.network/validators](https://cctools.network/validators), empieza por **Validator licenses**, **Validator rewards**, los validadores activos en los últimos 7 días y el número de **Super validators**, y sigue con un gráfico de las licencias por día.
+**Validadores**, en [cctools.network/validators](https://cctools.network/validators), empieza por **Licencias de validador**, **Recompensas de validador**, los validadores activos en los últimos 7 días y el número de **Super Validators**, y sigue con un gráfico de las licencias por día.
 
-El **Validator rewards ranking** lista cada party de validador con licencia por sus recompensas de validador de los últimos 30 días UTC completos, o de toda su vida, a partir de Loop Data, medidas una vez al día. Puedes buscar en él y filtrarlo por supervalidadores o por los demás, y por parties vinculadas o no a un proyecto del directorio. Cada fila muestra su posición, su proyecto cuando el directorio vincula uno, sus recompensas en CC, su parte del período, su versión de software y el último día en que estuvo activo. El ranking se descarga en CSV, y cada party abre una página propia.
+El **Ranking de recompensas de validador** lista cada party de validador con licencia por sus recompensas de validador de los últimos 30 días UTC completos, o de toda su vida, a partir de Loop Data, medidas una vez al día. Puedes buscar en él y filtrarlo por supervalidadores o por los demás, y por parties vinculadas o no a un proyecto del directorio. Cada fila muestra su posición, su proyecto cuando el directorio vincula uno, sus recompensas en CC, su parte del período, su versión de software y el último día en que estuvo activo. El ranking se descarga en CSV, y cada party abre una página propia.
 
-## Super validators
+## Super Validators
 
-**Super validators**, en [cctools.network/super-validators](https://cctools.network/super-validators), muestra cuántos hay, los votos que necesita una propuesta, el peso total de recompensa y las recompensas de supervalidador del día, antes del reparto de cada miembro entre sus beneficiarios. Cada miembro aparece con su peso de recompensa, su parte del peso, su parte de las recompensas de supervalidador del día según ese peso, su último voto de precio y la ronda en que se unió. **Votes on open proposals** muestra el voto de cada miembro en cada propuesta abierta.
+**Super Validators**, en [cctools.network/super-validators](https://cctools.network/super-validators), muestra cuántos hay, los votos que necesita una propuesta, el peso total de recompensa y las recompensas de supervalidador del día, antes del reparto de cada miembro entre sus beneficiarios. Cada miembro aparece con su peso de recompensa, su parte del peso, su parte de las recompensas de supervalidador del día según ese peso, su último voto de precio y la ronda en que se unió. **Votos en propuestas abiertas** muestra el voto de cada miembro en cada propuesta abierta.
 
 Cada supervalidador emite un voto, sea cual sea su peso, y las recompensas de supervalidador de cada ronda se reparten según el peso de recompensa.
 
-## Featured apps
+## Featured Apps
 
-**Featured apps**, en [cctools.network/apps](https://cctools.network/apps), cuenta los featured app rights al final del día y sus recompensas de app, cuántos se destacaron por un voto de gobernanza y cuántos están vinculados a un proyecto del directorio. Muestra un gráfico de los rights por día y lista los votos de concesión y de retirada de los últimos 30 días. Los rights se conceden por party proveedora, así que una app que opera desde varias parties tiene varios.
+**Featured Apps**, en [cctools.network/apps](https://cctools.network/apps), cuenta los featured app rights al final del día y sus recompensas de app, cuántos se destacaron por un voto de gobernanza y cuántos están vinculados a un proyecto del directorio. Muestra un gráfico de los rights por día y lista los votos de concesión y de retirada de los últimos 30 días. Los rights se conceden por party proveedora, así que una app que opera desde varias parties tiene varios.
 
-## Governance
+## Gobernanza
 
-**Governance**, en [cctools.network/governance](https://cctools.network/governance), sigue las propuestas que votan los supervalidadores: las votaciones en curso, la lista de propuestas tal como la guarda Canton Scan (**Open**, **Executed**, **Rejected** o **Expired**) con una búsqueda por solicitante, app o motivo, los supervalidadores, el **SV reference vote** junto al precio de mercado, el umbral de votación y los resultados. La tasa de aprobación cuenta las propuestas ejecutadas entre las decididas.
+**Gobernanza**, en [cctools.network/governance](https://cctools.network/governance), sigue las propuestas que votan los supervalidadores: las votaciones en curso, la lista de propuestas tal como la guarda Canton Scan (**Abierta**, **Ejecutada**, **Rechazada** o **Vencida**) con una búsqueda por solicitante, app o motivo, los supervalidadores, el **Voto de referencia SV** junto al precio de mercado, el umbral de votación y los resultados. La tasa de aprobación cuenta las propuestas ejecutadas entre las decididas.
 
 Las propuestas, los resúmenes de los solicitantes, cada voto, los supervalidadores, sus pesos y sus votos de precio vienen de Canton Scan; las horas de apertura que Scan todavía no da para las propuestas más antiguas son una copia única de Loop Data (antes Lighthouse). Los CIP y su estado son públicos en [github.com/canton-foundation/cips](https://github.com/canton-foundation/cips).
 
-## Upgrades
+## Mejoras
 
-**Upgrades**, en [cctools.network/network/upgrades](https://cctools.network/network/upgrades), muestra la próxima actualización de MainNet (lo que exige, su versión de protocolo y su calendario on-chain), cuántos validadores activos están listos, los validadores activos por versión y las próximas actualizaciones del calendario. **Check your validator** recibe el party ID de tu validador.
+**Mejoras**, en [cctools.network/network/upgrades](https://cctools.network/network/upgrades), muestra la próxima actualización de MainNet (lo que exige, su versión de protocolo y su calendario on-chain), cuántos validadores activos están listos, los validadores activos por versión y las próximas actualizaciones del calendario. **Comprueba tu validador** recibe el party ID de tu validador.
 
 ## Dev Fund
 
 **Dev Fund**, en [cctools.network/dev-fund](https://cctools.network/dev-fund), sigue el Canton Development Fund: la parte de la emisión de cada ronda que va a él, los grants aprobados y comprometidos, lo que se ha pagado, los hitos pagados, las RFP del roadmap, las próximas votaciones de hitos por cerrar y los pagos más recientes. Cada propuesta y cada RFP tiene una página propia, y los grants, los hitos y las propuestas se descargan en CSV.
 
-**On the ledger** muestra lo que salió del fondo cada día UTC, leído de Scan, junto a los pagos que dan los avisos de la Foundation. Lista las asignaciones más recientes encontradas en el ledger, cada una con su update ID, su grant y su hito, y las asignaciones por equipo del grant, vinculadas al directorio.
+**En el ledger** muestra lo que salió del fondo cada día UTC, leído de Scan, junto a los pagos que dan los avisos de la Foundation. Lista las asignaciones más recientes encontradas en el ledger, cada una con su update ID, su grant y su hito, y las asignaciones por equipo del grant, vinculadas al directorio.
 
-Cada bloque indica su fuente y cuándo se leyó, y la página [Methodology](https://cctools.network/methodology) explica cómo se recopila cada cifra.
+Cada bloque indica su fuente y cuándo se leyó, y la página [Metodología](https://cctools.network/methodology) explica cómo se recopila cada cifra.

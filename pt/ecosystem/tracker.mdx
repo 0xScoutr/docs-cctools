@@ -3,25 +3,25 @@ title: "Party Lookup"
 description: "Consulte qualquer party da Canton pelo nome ou pelo party id: o saldo em CC, as transferências e as contrapartes em 30 dias, sem login."
 ---
 
-## O que é o Party lookup
+## O que é a Busca de party
 
-O **Party lookup**, em [cctools.network/tracker](https://cctools.network/tracker) e no rodapé, abre qualquer party da Canton em modo de leitura. Não é preciso login, e nada é salvo numa conta.
+A **Busca de party**, em [cctools.network/tracker](https://cctools.network/tracker) e no rodapé, abre qualquer party da Canton em modo de leitura. Não é preciso login, e nada é salvo numa conta.
 
 Ele mostra o que a rede torna público: saldos de CC, transferências de CC e há quanto tempo uma party está ativa. As outras atividades na Canton são privadas às parties envolvidas, então não aparecem aqui.
 
 ## Encontre uma party
 
-Pesquise pelo nome de um projeto ou de um ANS, ou cole um party id: um nome, dois pontos duas vezes e depois 68 caracteres hexadecimais. Cada sugestão diz o que é a correspondência: **Validator**, **Featured app**, **Validator and featured app**, **ANS name** ou **Project**. Clique em **Look up** para abrir a party. Você também pode colar um party id completo na busca do site.
+Pesquise pelo nome de um projeto ou de um ANS, ou cole um party id: um nome, dois pontos duas vezes e depois 68 caracteres hexadecimais. Cada sugestão diz o que é a correspondência: **Validador**, **Featured App**, **Validador e Featured App**, **Nome ANS** ou **Projeto**. Clique em **Consultar** para abrir a party. Você também pode colar um party id completo na busca do site.
 
-**Recent lookups** guarda as últimas 8 parties que você abriu, só neste navegador, e **Clear** limpa a lista.
+**Recent lookups** guarda as últimas 8 parties que você abriu, só neste navegador, e **Limpar** limpa a lista.
 
 ## O que você vê
 
-- **O cabeçalho** - o nome da party ou o id curto, o que ela é (por exemplo Validator ou Featured app), o party id com botão de copiar e **Look up another party**
-- **Balance** - o total em CC e o valor em USD, **Unlocked**, **Locked**, **Rewards, last 30 days** e **Active since**, o nó em que ela está hospedada e o projeto do diretório com o qual está listada, quando for o caso
-- **Balance, last 30 days** - um gráfico, desenhado quando todas as leituras estão completas e o saldo está ao vivo; caso contrário, a página diz por quê
-- **Activity, last 30 days** - transferências, recebido, enviado e contrapartes, marcados com "at least" quando uma leitura foi parcial
-- **Latest transfers** - horário (UTC), valor, direção e contraparte, com CSV
-- **Top counterparties** - as cinco parties com quem ela mais trocou em 30 dias, cada uma abrindo a sua própria consulta
+- **O cabeçalho** - o nome da party ou o id curto, o que ela é (por exemplo Validator ou Featured app), o party id com botão de copiar e **Buscar outra party**
+- **Saldo** - o total em CC e o valor em USD, **Desbloqueado**, **Bloqueado**, **Recompensas, últimos 30 dias** e **Ativa desde**, o nó em que ela está hospedada e o projeto do diretório com o qual está listada, quando for o caso
+- **Saldo, últimos 30 dias** - um gráfico, desenhado quando todas as leituras estão completas e o saldo está ao vivo; caso contrário, a página diz por quê
+- **Atividade, últimos 30 dias** - transferências, recebido, enviado e contrapartes, marcados com "at least" quando uma leitura foi parcial
+- **Transferências mais recentes** - horário (UTC), valor, direção e contraparte, com CSV
+- **Principais contrapartes** - as cinco parties com quem ela mais trocou em 30 dias, cada uma abrindo a sua própria consulta
 
 Os saldos vêm da Loop Data API, ou de um provedor reserva cujo snapshot pode ter mais de 3 horas, ou são o último saldo conhecido, e a página diz qual é o caso e quando. As consultas são limitadas por visitante, e uma resposta fica guardada por até dois minutos.

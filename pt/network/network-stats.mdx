@@ -1,20 +1,20 @@
 ---
 title: "O registro diário"
-description: "O Network overview e o registro diário aberto da Canton Network: o que um dia contém, os gráficos ao redor dele e como baixá-lo e citá-lo."
+description: "A Visão geral da rede e o registro diário aberto da Canton Network: o que um dia contém, os gráficos ao redor dele e como baixá-lo e citá-lo."
 ---
 
 ## O que é o registro diário
 
-O **Network overview**, primeiro item do menu **Network** em [cctools.network/network](https://cctools.network/network), abre no registro diário: o registro público do estado da rede Canton, uma linha por dia UTC, derivada do Canton Scan. A página abre no dia mais recente, e o campo de data abre qualquer outro dia no seu próprio endereço, `cctools.network/network/AAAA-MM-DD`.
+A **Visão geral da rede**, primeiro item do menu **Rede** em [cctools.network/network](https://cctools.network/network), abre no registro diário: o registro público do estado da rede Canton, uma linha por dia UTC, derivada do Canton Scan. A página abre no dia mais recente, e o campo de data abre qualquer outro dia no seu próprio endereço, `cctools.network/network/AAAA-MM-DD`.
 
 ## O que um dia contém
 
-Os **Key figures** de um dia são:
+Os **Números-chave** de um dia são:
 
-- **Super validators** e o **Voting threshold**
-- **Featured app rights** e **Validator licenses**
-- **Supply**, **Net supply change** e **Scheduled issuance**
-- **SV reference vote**, o preço do CC votado pelos super validadores
+- **Super Validators** e o **Limite de votação**
+- **Direitos de Featured App** e **Licenças de validador**
+- **Oferta**, **Variação líquida da oferta** e **Emissão agendada**
+- **Referência dos SVs**, o preço do CC votado pelos super validadores
 
 Um dia fecha às 00:00 UTC. Os valores dele são provisórios até o dia se assentar, depois finais, e um valor final só muda por uma revisão registrada. Um valor que não foi registrado fica vazio, nunca zero, e o motivo aparece junto com o dia. A página própria de cada dia mostra as lacunas e as revisões.
 
@@ -22,27 +22,27 @@ O Canton Coin é emitido a cada rodada, num cronograma que diminui com o tempo. 
 
 ## O resto da página
 
-- **The network since genesis** - contagens por dia UTC desde o primeiro retrato da rede
-- Um atalho para cada página de Network, depois **Network activity**, as transações por dia e os featured apps nelas
-- **CC burned** - o burn do Canton Scan, o último dia UTC completo por hora e os outros períodos por dia UTC, fora do registro até o registro medir o burn
-- **Burned and scheduled issuance** - o CC queimado como parte do CC que os mesmos dias programaram
-- **Next halving** - a rodada mais recente, a rodada em que o próximo degrau começa, e o que um dia programa agora e depois dele
-- **Issuance schedule** - cada fase com os seus anos, a sua primeira rodada, o CC que ela programa por ano e a sua divisão, sem oferta máxima
-- **Scheduled issuance** - a emissão de cada dia dividida nas suas partes de recompensa
-- **The last seven days** e **Every day of the record**, um quadrado por dia, cada um abrindo o seu dia
-- **Fees and rounds** e **Super validators** - do estado de governança que a CCTools lê a cada hora
+- **A rede desde Genesis** - contagens por dia UTC desde o primeiro retrato da rede
+- Um atalho para cada página de Rede, depois **Atividade da rede**, as transações por dia e os featured apps nelas
+- **CC queimados** - o burn do Canton Scan, o último dia UTC completo por hora e os outros períodos por dia UTC, fora do registro até o registro medir o burn
+- **Queimado e emissão agendada** - o CC queimado como parte do CC que os mesmos dias programaram
+- **Próximo halving** - a rodada mais recente, a rodada em que o próximo degrau começa, e o que um dia programa agora e depois dele
+- **Cronograma de emissão** - cada fase com os seus anos, a sua primeira rodada, o CC que ela programa por ano e a sua divisão, sem oferta máxima
+- **Emissão agendada** - a emissão de cada dia dividida nas suas partes de recompensa
+- **Os últimos sete dias** e **Todos os dias do registro**, um quadrado por dia, cada um abrindo o seu dia
+- **Taxas e rodadas** e **Super Validators** - do estado de governança que a CCTools lê a cada hora
 
-Os gráficos com **24H**, **7D**, **30D**, **90D** ou **All** acima deles trocam o seu período. Um período só aparece onde os dados o cobrem.
+Os gráficos com **24H**, **7D**, **30D**, **90D** ou **Todas** acima deles trocam o seu período. Um período só aparece onde os dados o cobrem.
 
 O cronograma e o halving são lidos da curva de emissão da rede e do registro. Eles falam em emissão programada, nunca em emissão cunhada: uma recompensa não reivindicada não é cunhada.
 
 ## Taxas e rodadas
 
-**Fees and rounds**, em [cctools.network/network/fees](https://cctools.network/network/fees), mostra o que custa usar a rede: o preço do tráfego por MB, o tráfego gratuito que cada nó recebe em cada janela, e a duração da rodada. Desde a CIP-0078, uma transferência e um novo holding não têm taxa em CC. A página também traz um gráfico das rodadas por dia.
+**Taxas e rodadas**, em [cctools.network/network/fees](https://cctools.network/network/fees), mostra o que custa usar a rede: o preço do tráfego por MB, o tráfego gratuito que cada nó recebe em cada janela, e a duração da rodada. Desde a CIP-0078, uma transferência e um novo holding não têm taxa em CC. A página também traz um gráfico das rodadas por dia.
 
 ## Queimado e cunhado
 
-**Burned and minted**, em [cctools.network/network/supply](https://cctools.network/network/supply), põe o CC queimado ao lado do CC cunhado por dia UTC, e a variação líquida da oferta entre os dois. O CC cunhado é estimado como a variação líquida da oferta mais o CC queimado, para os dias que têm os dois. **Issuance by category** mostra o que as rodadas programaram, que não é oferta cunhada.
+**Queima e cunhagem**, em [cctools.network/network/supply](https://cctools.network/network/supply), põe o CC queimado ao lado do CC cunhado por dia UTC, e a variação líquida da oferta entre os dois. O CC cunhado é estimado como a variação líquida da oferta mais o CC queimado, para os dias que têm os dois. **Emissão por categoria** mostra o que as rodadas programaram, que não é oferta cunhada.
 
 ## Baixar e citar
 
@@ -59,6 +59,6 @@ O registro da página, os arquivos abertos e a API trazem os mesmos números. Os
 
 Os dados por rodada também não exigem chave, em `https://api.cctools.network/api/open/network-history/v1/`: `round-issuance.csv` traz a emissão de cada rodada por categoria, que as colunas de emissão de um dia somam de `first_round` a `last_round`, e `rounds.csv` os totais CIP-0104 calculados pelos super validadores, das rodadas que os Scans deles ainda guardavam quando foram lidas.
 
-O botão **Cite**, ao lado do título de um dia, gera uma citação com o link permanente do dia, e a página informa a licença e a atribuição no rodapé.
+O botão **Citar**, ao lado do título de um dia, gera uma citação com o link permanente do dia, e a página informa a licença e a atribuição no rodapé.
 
-O menu de cada bloco oferece **Cite**, **Download CSV**, **API** e **Ask Synchro**, onde se aplicam. **Cite** gera uma citação **Plain** que termina com o link da página, e **BibTeX** onde o bloco a tem. Um bloco com uma nota de IA abre em **Summary**: a nota e o link da página.
+O menu de cada bloco oferece **Citar**, **Baixar CSV**, **API** e **Perguntar ao Synchro**, onde se aplicam. **Citar** gera uma citação **Texto simples** que termina com o link da página, e **BibTeX** onde o bloco a tem. Um bloco com uma nota de IA abre em **Resumo**: a nota e o link da página.

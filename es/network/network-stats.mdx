@@ -1,20 +1,20 @@
 ---
 title: "El registro diario"
-description: "El Network overview y el registro diario abierto de Canton Network: qué contiene un día, los gráficos que lo rodean y cómo descargarlo y citarlo."
+description: "El Resumen de la red y el registro diario abierto de Canton Network: qué contiene un día, los gráficos que lo rodean y cómo descargarlo y citarlo."
 ---
 
 ## Qué es el registro diario
 
-El **Network overview**, primero del menú **Network** en [cctools.network/network](https://cctools.network/network), se abre en el registro diario: el registro público del estado de la red Canton, una fila por día UTC, derivada de Canton Scan. La página se abre en el día más reciente, y su campo de fecha abre cualquier otro día en su propia dirección, `cctools.network/network/AAAA-MM-DD`.
+El **Resumen de la red**, primero del menú **Red** en [cctools.network/network](https://cctools.network/network), se abre en el registro diario: el registro público del estado de la red Canton, una fila por día UTC, derivada de Canton Scan. La página se abre en el día más reciente, y su campo de fecha abre cualquier otro día en su propia dirección, `cctools.network/network/AAAA-MM-DD`.
 
 ## Qué contiene un día
 
-Los **Key figures** de un día son:
+Las **Cifras clave** de un día son:
 
-- **Super validators** y el **Voting threshold**
-- **Featured app rights** y **Validator licenses**
-- **Supply**, **Net supply change** y **Scheduled issuance**
-- **SV reference vote**, el precio de CC que votan los supervalidadores
+- **Super Validators** y el **Umbral de votación**
+- **Derechos de Featured App** y **Licencias de validador**
+- **Suministro**, **Cambio neto del suministro** y **Emisión programada**
+- **Voto de referencia SV**, el precio de CC que votan los supervalidadores
 
 Un día cierra a las 00:00 UTC. Sus valores son provisionales hasta que el día se asienta, luego finales, y un valor final solo cambia mediante una revisión registrada. Un valor que no se registró queda vacío, nunca en cero, y su motivo aparece junto a su día. La página propia de cada día muestra sus huecos y revisiones.
 
@@ -22,27 +22,27 @@ Canton Coin se emite en cada ronda según un calendario que disminuye con el tie
 
 ## El resto de la página
 
-- **The network since genesis** - recuentos por día UTC desde la primera foto de la red
-- Un acceso a cada página de Network, luego **Network activity**, las transacciones al día y las featured apps en ellas
-- **CC burned** - el burn de Canton Scan, el último día UTC completo por hora y los demás períodos por día UTC, fuera del registro hasta que el registro mida el burn
-- **Burned and scheduled issuance** - el CC quemado como parte del CC que programaron los mismos días
-- **Next halving** - la ronda más reciente, la ronda en que empieza el siguiente escalón, y lo que programa un día ahora y después de él
-- **Issuance schedule** - cada fase con sus años, su primera ronda, el CC que programa al año y su reparto, sin suministro máximo
-- **Scheduled issuance** - la emisión de cada día dividida en sus partes de recompensa
-- **The last seven days** y **Every day of the record**, un cuadrado por día, cada uno abriendo su día
-- **Fees and rounds** y **Super validators** - del estado de gobernanza que CCTools lee cada hora
+- **La red desde su génesis** - recuentos por día UTC desde la primera foto de la red
+- Un acceso a cada página de Red, luego **Actividad de la red**, las transacciones al día y las featured apps en ellas
+- **CC quemados** - el burn de Canton Scan, el último día UTC completo por hora y los demás períodos por día UTC, fuera del registro hasta que el registro mida el burn
+- **Quemado y emisión programada** - el CC quemado como parte del CC que programaron los mismos días
+- **Próximo halving** - la ronda más reciente, la ronda en que empieza el siguiente escalón, y lo que programa un día ahora y después de él
+- **Calendario de emisión** - cada fase con sus años, su primera ronda, el CC que programa al año y su reparto, sin suministro máximo
+- **Emisión programada** - la emisión de cada día dividida en sus partes de recompensa
+- **Los últimos siete días** y **Cada día del registro**, un cuadrado por día, cada uno abriendo su día
+- **Comisiones y rondas** y **Super Validators** - del estado de gobernanza que CCTools lee cada hora
 
-Los gráficos con **24H**, **7D**, **30D**, **90D** o **All** encima cambian su período. Un período solo aparece donde los datos lo cubren.
+Los gráficos con **24H**, **7D**, **30D**, **90D** o **Todos** encima cambian su período. Un período solo aparece donde los datos lo cubren.
 
 El calendario y el halving se leen de la curva de emisión de la red y del registro. Hablan de emisión programada, nunca de emisión acuñada: una recompensa no reclamada no se acuña.
 
 ## Comisiones y rondas
 
-**Fees and rounds**, en [cctools.network/network/fees](https://cctools.network/network/fees), muestra lo que cuesta usar la red: el precio del tráfico por MB, el tráfico gratuito que cada nodo recibe en cada ventana, y la duración de la ronda. Desde la CIP-0078, una transferencia y una nueva tenencia no llevan comisión en CC. La página también grafica las rondas por día.
+**Comisiones y rondas**, en [cctools.network/network/fees](https://cctools.network/network/fees), muestra lo que cuesta usar la red: el precio del tráfico por MB, el tráfico gratuito que cada nodo recibe en cada ventana, y la duración de la ronda. Desde la CIP-0078, una transferencia y una nueva tenencia no llevan comisión en CC. La página también grafica las rondas por día.
 
 ## Quemado y acuñado
 
-**Burned and minted**, en [cctools.network/network/supply](https://cctools.network/network/supply), pone el CC quemado junto al CC acuñado por día UTC, y la variación neta del suministro entre ambos. El CC acuñado se estima como la variación neta del suministro más el CC quemado, para los días que tienen ambos. **Issuance by category** muestra lo que programaron las rondas, que no es suministro acuñado.
+**Quemado y acuñado**, en [cctools.network/network/supply](https://cctools.network/network/supply), pone el CC quemado junto al CC acuñado por día UTC, y la variación neta del suministro entre ambos. El CC acuñado se estima como la variación neta del suministro más el CC quemado, para los días que tienen ambos. **Emisión por categoría** muestra lo que programaron las rondas, que no es suministro acuñado.
 
 ## Descargar y citar
 
@@ -59,6 +59,6 @@ El registro de la página, los archivos abiertos y la API son las mismas cifras.
 
 Los datos por ronda tampoco necesitan clave, en `https://api.cctools.network/api/open/network-history/v1/`: `round-issuance.csv` tiene la emisión de cada ronda por categoría, que las columnas de emisión de un día suman de `first_round` a `last_round`, y `rounds.csv` los totales CIP-0104 que calcularon los supervalidadores, para las rondas que sus Scans aún tenían al leerlas.
 
-El botón **Cite**, junto al título de un día, da una cita con el enlace permanente del día, y la página indica la licencia y la atribución al pie.
+El botón **Citar**, junto al título de un día, da una cita con el enlace permanente del día, y la página indica la licencia y la atribución al pie.
 
-El menú de cada bloque ofrece **Cite**, **Download CSV**, **API** y **Ask Synchro**, donde corresponden. **Cite** da una cita **Plain** que termina con el enlace de la página, y **BibTeX** donde el bloque la tiene. Un bloque con una nota de IA se abre en **Summary**: la nota y el enlace de la página.
+El menú de cada bloque ofrece **Citar**, **Descargar CSV**, **API** y **Preguntar a Synchro**, donde corresponden. **Citar** da una cita **Texto simple** que termina con el enlace de la página, y **BibTeX** donde el bloque la tiene. Un bloque con una nota de IA se abre en **Resumen**: la nota y el enlace de la página.
