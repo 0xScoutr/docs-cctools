@@ -43,12 +43,12 @@ Se refleja en cada respuesta como `meta.tier`.
 | **Pro** | 60 solicitudes por minuto, 1.000 llamadas por día | Incluido con [CCTools Pro](https://cctools.network/pro), que se paga una sola vez en Canton Coin, para uso personal. Se activa en cuanto Pro lo está y dura lo mismo que Pro. |
 | **Data Starter** | 120 solicitudes por minuto, 20.000 llamadas por día | Se compra en Canton Coin, mensual o anual. Uso comercial, con atribución. |
 | **Data Team** | 600 solicitudes por minuto, sin tope diario | Se compra en Canton Coin, mensual o anual. Uso comercial, con atribución. |
-| **Validator** | Sin límite por clave, sin tope diario | Un party ID de validador de Canton. Cada envío lo revisa una persona, normalmente en un día hábil. Plazo de 12 meses, gratis. |
+| **Validador** | Sin límite por clave, sin tope diario | Un party ID de validador de Canton. Cada envío lo revisa una persona, normalmente en un día hábil. Plazo de 12 meses, gratis. |
 | **Enterprise** | Sin límite por clave, sin tope diario | Uso comercial dentro de tu producto, según el pedido que acordemos. Contáctanos. |
 
 <Warning>
 Sin límite por clave no es lo mismo que sin límite. Cada solicitud a `/api/`,
-en todos los planes incluido Validator, también cuenta contra un techo de **600
+en todos los planes incluido Validador, también cuenta contra un techo de **600
 solicitudes por minuto por dirección IP**. Pasarte mucho de él, varias veces el
 techo en un minuto, puede llevar a un bloqueo temporal de la IP, así que espera tras
 un `429` en lugar de reintentar de inmediato. ¿Planeas un backfill que necesite
@@ -80,7 +80,7 @@ los planes que puedes contratar.
 - **Pro**: con [CCTools Pro](https://cctools.network/pro) activo, **Tu plan** muestra Pro, incluido con tu Pro, y pulsas **Clave nueva**. Cuando tus claves todavía no siguen tu Pro, por ejemplo después de extenderlo, la tarjeta **Claves** dice hasta cuándo dura tu Pro y ofrece **Actualizar claves**, que las pasa a él.
 - **Evaluación**: para probar la API antes de comprar, pide una clave de evaluación a nuestro equipo. Una cuenta que nunca tuvo un plan la solicita en esa página; cualquier otra cuenta [nos contacta](https://cctools.network/contact). Nuestro equipo la emite a petición, solo para pruebas; cuánto dura está en [Planes y límites](/es/api/plans).
 - **Data Starter y Data Team**: **Buy Data Starter** o **Buy Data Team** y paga en Canton Coin, por un mes o por un año. Aceptas los [términos de la API](https://cctools.network/terms/api) al pagar. Los pagos de los planes Data no se reembolsan, salvo cuando la ley lo exija. Un plan no se renueva solo: el acceso termina al final del periodo salvo que lo renueves. Un plan Data comprado mientras corre el mismo plan u otro mayor empieza cuando ese termina. Un plan Data menor que está en curso se pausa mientras corre uno mayor y se reanuda después.
-- **Validator**: envía un party ID en la misma página.
+- **Validador**: envía un party ID en la misma página.
 - **Enterprise**: [contáctanos](https://cctools.network/contact).
 
 ¿Necesitas más de lo que da un plan? Habla con nosotros sobre Enterprise en
@@ -100,7 +100,7 @@ terminan. Cuando renuevas Pro o compras un plan Data, tus claves
 existentes toman la nueva cobertura, así que no hace falta crear otra: tras
 extender Pro, pulsa **Actualizar claves** en [/profile/api](https://cctools.network/profile/api)
 y tus claves se extienden en consecuencia. Pulsarlo nunca degrada nada: un plan
-Validator o Enterprise concedido a tu cuenta se mantiene. Cuando no queda ningún
+Validador o Enterprise concedido a tu cuenta se mantiene. Cuando no queda ningún
 plan, tus claves responden `401` con el código `plan_ended` y un `renew_url`.
 Renovar Pro o un plan Data las devuelve a funcionar; una evaluación terminada la
 extiende nuestro equipo, así que [contáctanos](https://cctools.network/contact).

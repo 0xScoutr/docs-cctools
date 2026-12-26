@@ -16,11 +16,11 @@ description: "Swap Canton tokens from your Loop wallet, move USDC between Ethere
 
 **Your swaps** lists your swaps and how each one ended.
 
-**On Cantex**, your wallet sends the token you pay to Cantex's swap address, with a memo naming the token you want and the least you accept. Cantex fills the swap in one transaction or not at all, usually within seconds and at most 15 minutes after you review it. If it does not, the amount stays locked until you withdraw it in Loop. Your wallet needs a receive pre-approval for the token you pay. Cantex charges its own fee, which varies, and a percentage swap fee, both in the quote, and shares part of its fee with CCTools.
+**On Cantex**, your wallet sends the token you pay to Cantex's swap address, with a memo naming the token you want and the least you accept. Cantex fills the swap in one transaction or not at all, usually within seconds and at most 15 minutes after you review it. If it does not, the amount stays locked until you withdraw it in Loop. Cantex charges its own fee, which varies, and a percentage swap fee, both in the quote, and shares part of its fee with CCTools.
 
 **On OneSwap**, your wallet sends the token you pay to a deposit address issued for that swap, with no memo. OneSwap takes its network fee from the deposit, the same at any amount, so it weighs most on a small swap; its platform fee can include a CCTools share. You receive at least the minimum, or OneSwap sends the deposit back.
 
-On both, Loop's network fee comes from your Fee Balance in Loop and is not returned. A quote is not reserved.
+On both, your wallet needs a receive pre-approval for the token you receive. Loop's network fee comes from your Fee Balance in Loop and is not returned. A quote is not reserved.
 
 CCTools keeps a private record of each swap (the amounts, the quote and the transaction ids, none of your party ids) for support. For a OneSwap swap, it sends OneSwap the tokens, the amount, the pool, the minimum and a reference of its own, none of your ids. CC transfers are public on Scan.
 

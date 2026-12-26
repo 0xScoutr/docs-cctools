@@ -16,11 +16,11 @@ description: "Intercambia tokens de Canton desde tu billetera Loop, mueve USDC e
 
 **Tus intercambios** lista tus swaps y cómo terminó cada uno.
 
-**En Cantex**, tu billetera envía el token que pagas a la dirección de swap de Cantex, con un memo que nombra el token que quieres y el mínimo que aceptas. Cantex ejecuta el swap en una sola transacción o no lo ejecuta, normalmente en segundos y como máximo 15 minutos después de que lo revisas. Si no lo ejecuta, el importe queda bloqueado hasta que lo retiras en Loop. Tu billetera necesita una preaprobación de recepción para el token que pagas. Cantex cobra su propia comisión, que varía, y una comisión porcentual del swap, ambas en la cotización, y comparte parte de su comisión con CCTools.
+**En Cantex**, tu billetera envía el token que pagas a la dirección de swap de Cantex, con un memo que nombra el token que quieres y el mínimo que aceptas. Cantex ejecuta el swap en una sola transacción o no lo ejecuta, normalmente en segundos y como máximo 15 minutos después de que lo revisas. Si no lo ejecuta, el importe queda bloqueado hasta que lo retiras en Loop. Cantex cobra su propia comisión, que varía, y una comisión porcentual del swap, ambas en la cotización, y comparte parte de su comisión con CCTools.
 
 **En OneSwap**, tu billetera envía el token que pagas a una dirección de depósito creada para ese swap, sin memo. OneSwap descuenta del depósito su comisión de red, igual para cualquier importe, así que pesa más en un swap pequeño; su comisión de plataforma puede incluir una parte para CCTools. Recibes al menos el mínimo, o OneSwap devuelve el depósito.
 
-En ambos, la comisión de red de Loop sale de tu Fee Balance en Loop y no se devuelve. Una cotización no se reserva.
+En ambos, tu billetera necesita una preaprobación de recepción para el token que recibes. La comisión de red de Loop sale de tu Fee Balance en Loop y no se devuelve. Una cotización no se reserva.
 
 CCTools guarda un registro privado de cada swap (los importes, la cotización y los ids de transacción, ninguno de tus party ids) para soporte. Para un swap en OneSwap, le envía a OneSwap los tokens, el importe, la pool, el mínimo y una referencia propia, ninguno de tus ids. Las transferencias de CC son públicas en Scan.
 
