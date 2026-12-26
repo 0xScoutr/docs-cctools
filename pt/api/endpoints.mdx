@@ -20,10 +20,10 @@ algumas ignoram `limit` por completo. Leia o `limit` devolvido em
 `pagination` em vez de supor. Um valor fora da faixa aceita é ajustado em
 silêncio para o valor válido mais próximo; nunca retorna erro.
 
-`pagination.total` é o total real na maioria das listas. Em `/news` e
-`/markets/tokens` ele é apenas o tamanho da página que você recebeu, então
-pagine até receber menos itens que o seu `limit` em vez de comparar com
-`total`.
+`pagination.total` é o total real na maioria das listas. Em `/news` ele é
+apenas o tamanho da página que você recebeu, então pagine até receber menos
+itens que o seu `limit`. `/markets/tokens` não aceita `limit` nem `offset`:
+responde até 200 linhas de uma vez.
 
 <Note>
 Troque `cck_...` por uma das suas chaves em
@@ -33,13 +33,10 @@ interativo com botão de envio ao vivo em
 </Note>
 
 <Warning>
-**Cache frio.** A maioria dos endpoints servidos por um cache aquecido por cron
-responde `503` com o código `warming_up` em vez de devolver um corpo vazio.
-Trate isso como nova tentativa, não como resultado vazio. Três se comportam de
-outro jeito e vale saber antes de construir em cima deles: `/governance` e
-`/network/stats` respondem `200` com campos nulos ou zerados, e
-`/featured-apps/{slug}` responde `404`, indistinguível de um slug que não
-existe.
+**Cache frio.** Os endpoints servidos por um cache respondem `503` com o código
+`warming_up` em vez de um corpo vazio: tente de novo em um minuto.
+`/network/stats` responde `200`, com `null` no número que não conseguiu ler;
+`as_of` traz a hora de cada número e `stale` cita os atrasados.
 </Warning>
 
 <Warning>

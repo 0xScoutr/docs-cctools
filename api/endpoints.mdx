@@ -20,10 +20,10 @@ and a few ignore `limit` entirely. Read the `limit` echoed back in
 `pagination` rather than assuming. A value outside the accepted range is
 clamped to the nearest valid one silently; it never returns an error.
 
-`pagination.total` is the real total on most lists. On `/news` and
-`/markets/tokens` it is only the size of the page you got back, so paginate
-until you receive fewer items than your `limit` instead of comparing against
-`total`.
+`pagination.total` is the real total on most lists. On `/news` it is only the
+size of the page you got back, so page until you receive fewer items than your
+`limit`. `/markets/tokens` takes no `limit` or `offset`: it answers up to 200
+rows at once.
 
 <Note>
 Replace `cck_...` with one of your keys from
@@ -32,12 +32,10 @@ with a live Send button is at [cctools.network/api-docs](https://cctools.network
 </Note>
 
 <Warning>
-**Cold cache.** Most endpoints served from a cron-warmed cache answer `503`
-with code `warming_up` rather than returning an empty body. Treat that as a
-retry, not as an empty result. Three behave differently and are worth knowing
-before you build on them: `/governance` and `/network/stats` answer `200`
-with null or zero fields, and `/featured-apps/{slug}` answers `404`, which is
-indistinguishable from a slug that does not exist.
+**Cold cache.** Endpoints served from a cache answer `503` with code
+`warming_up` rather than an empty body: retry in a minute. `/network/stats`
+answers `200` instead, with `null` for a figure it could not read; `as_of`
+gives each figure's time and `stale` names the late ones.
 </Warning>
 
 <Warning>

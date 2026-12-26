@@ -17,9 +17,9 @@ icon: "list"
 列表的上限更低（50 或 100），还有几个完全忽略 `limit`。请读取 `pagination` 中回传的
 `limit`，不要凭假设。超出可接受范围的值会被静默地调整为最接近的有效值，而不会返回错误。
 
-在大多数列表中，`pagination.total` 是真实总数。但在 `/news` 和
-`/markets/tokens` 中，它只是你这一页拿到的条数，所以请分页直到收到的条目少于你的
-`limit`，而不要拿它和 `total` 比较。
+在大多数列表中，`pagination.total` 是真实总数。但在 `/news` 中，它只是你这一页拿到的
+条数，所以请分页直到收到的条目少于你的 `limit`。`/markets/tokens` 不接受 `limit` 或
+`offset`：它一次最多返回 200 行。
 
 <Note>
 把 `cck_...` 替换为你在
@@ -29,10 +29,9 @@ icon: "list"
 </Note>
 
 <Warning>
-**冷缓存。** 大多数由 cron 预热缓存提供的 endpoint 在缓存为空时会返回 `503` 并带上
-`warming_up` 代码，而不是返回空内容。请把它当作需要重试，而不是空结果。有三个的行为
-不同，在基于它们开发之前值得了解：`/governance` 和 `/network/stats` 会返回 `200`，
-字段为 null 或 0；`/featured-apps/{slug}` 会返回 `404`，这与 slug 不存在无法区分。
+**冷缓存。** 由缓存提供的 endpoint 在缓存为空时返回 `503` 和 `warming_up` 代码，而不是
+空内容：请在一分钟后重试。`/network/stats` 则返回 `200`，无法读取的数值为 `null`；
+`as_of` 给出每个数值的时间，`stale` 列出滞后的数值。
 </Warning>
 
 <Warning>
